@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+auth_manager.py
+clean_ghost_rows.py
+final_cleanup.py
+cleanup_db.py
+clean_ghosts_2.py
+data_backup.db
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# Database
+# data.db  <-- WE KEEP THIS for the template, but notice user warning on persistence

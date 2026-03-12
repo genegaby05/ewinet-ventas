@@ -1,0 +1,71 @@
+/* Ewinet Brand Styling: Red and White Theme */
+
+:root {
+    --brand-red: #e30613;
+    --brand-dark-red: #c10511;
+    --primary-gradient: linear-gradient(135deg, var(--brand-red) 0%, var(--brand-dark-red) 100%);
+    --bg-color: #f8f9fa;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+    --glass-border: rgba(227, 6, 19, 0.2);
+}
+
+.stApp {
+    background-color: var(--bg-color);
+    font-family: 'Inter', sans-serif;
+    color: var(--text-color);
+}
+
+/* Glassmorphism/Modern containers */
+div[data-testid="stVerticalBlock"] > div:has(div.stDataFrame), 
+div[data-testid="stVerticalBlock"] > div:has(div.stDataEditor) {
+    background: var(--card-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Sidebar styling */
+section[data-testid="stSidebar"] {
+    background-color: #ffffff !important;
+    border-right: 2px solid var(--brand-red);
+}
+
+section[data-testid="stSidebar"] h1, 
+section[data-testid="stSidebar"] h2, 
+section[data-testid="stSidebar"] h3 {
+    color: var(--brand-red) !important;
+}
+
+/* Buttons */
+.stButton>button {
+    background: var(--primary-gradient);
+    color: white !important;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(227, 6, 19, 0.3);
+}
+
+/* Titles */
+h1, h2, h3 {
+    color: var(--brand-red) !important;
+}
+
+/* Custom logo container */
+.logo-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.logo-container img {
+    max-width: 250px;
+}
